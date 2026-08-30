@@ -1,0 +1,47 @@
+{
+    "name": "italix/auth",
+    "description": "Password authentication with leak-resistant ordering, and abstaining authorization policies. Ships no table and no session handling.",
+    "type": "library",
+    "license": "MPL-2.0",
+    "version": "2.0.0",
+    "keywords": [
+        "authentication",
+        "authorization",
+        "policies",
+        "password",
+        "gate"
+    ],
+    "homepage": "https://github.com/italix-net/auth",
+    "authors": [
+        {
+            "name": "Italix",
+            "email": "info@italix.net"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "italix/contracts": "^2.0"
+    },
+    "suggest": {
+        "italix/crypto": "Provides the RateLimiter the Authenticator takes"
+    },
+    "require-dev": {
+        "italix/crypto": "^2.0",
+        "italix/testing": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Italix\\Auth\\": ""
+        },
+        "files": [
+            "functions.php"
+        ]
+    },
+    "scripts": {
+        "test": [
+            "php tests/AuthTest.php"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
